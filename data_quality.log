@@ -1,0 +1,122 @@
+2025-12-26 07:57:18,279 - INFO - ============================================================
+2025-12-26 07:57:18,279 - INFO - BARCODE RESOLUTION - APPROACH 1 (ENHANCED)
+2025-12-26 07:57:18,279 - INFO - ============================================================
+2025-12-26 07:57:18,279 - INFO - Barcode: 4005808210446
+2025-12-26 07:57:18,279 - INFO - Country: UK
+2025-12-26 07:57:18,279 - INFO - City: London
+2025-12-26 07:57:18,279 - INFO - 
+Loading data files...
+2025-12-26 07:57:18,279 - INFO - Successfully read /Users/jauneetsingh/task-1/products.csv with encoding: utf-8
+2025-12-26 07:57:18,279 - INFO - Loaded 9 valid rows from products.csv (Total: 9, Valid: 9, Duplicates removed: 0)
+2025-12-26 07:57:18,279 - INFO - Successfully read /Users/jauneetsingh/task-1/websites.csv with encoding: utf-8
+2025-12-26 07:57:18,279 - DEBUG - Row 3: Duplicate barcode '4005808210446' removed
+2025-12-26 07:57:18,279 - DEBUG - Row 4: Duplicate barcode '4005808210446' removed
+2025-12-26 07:57:18,279 - DEBUG - Row 5: Duplicate barcode '4005808210446' removed
+2025-12-26 07:57:18,279 - DEBUG - Row 7: Duplicate barcode '4005808210453' removed
+2025-12-26 07:57:18,279 - DEBUG - Row 9: Duplicate barcode '1234567890123' removed
+2025-12-26 07:57:18,280 - DEBUG - Row 13: Duplicate barcode '5555555555555' removed
+2025-12-26 07:57:18,280 - INFO - Loaded 6 valid rows from websites.csv (Total: 12, Valid: 6, Duplicates removed: 6)
+2025-12-26 07:57:18,280 - INFO - Successfully read /Users/jauneetsingh/task-1/stores.csv with encoding: utf-8
+2025-12-26 07:57:18,280 - INFO - Loaded 14 valid rows from stores.csv (Total: 14, Valid: 14, Duplicates removed: 0)
+2025-12-26 07:57:18,280 - INFO - 
+Searching for product with barcode: 4005808210446
+2025-12-26 07:57:18,280 - INFO - Product found (exact match): Nivea Soft Moisturizing Cream by Nivea
+2025-12-26 07:57:18,280 - INFO - 
+Searching for websites...
+2025-12-26 07:57:18,280 - INFO - Found 1 websites
+2025-12-26 07:57:18,280 - INFO - 
+Searching for nearby stores...
+2025-12-26 07:57:18,280 - INFO - Found 6 nearby stores
+2025-12-26 07:57:18,280 - INFO - 
+Confidence level: High
+2025-12-26 07:57:18,385 - INFO - NumExpr defaulting to 10 threads.
+2025-12-26 07:57:18,489 - INFO - 
+Processing complete!
+2025-12-26 07:57:40,372 - INFO - ============================================================
+2025-12-26 07:57:40,372 - INFO - BARCODE RESOLUTION - APPROACH 1 (ENHANCED)
+2025-12-26 07:57:40,372 - INFO - ============================================================
+2025-12-26 07:57:40,372 - INFO - Barcode: 4005808210446
+2025-12-26 07:57:40,372 - INFO - Country: UK
+2025-12-26 07:57:40,372 - INFO - City: London
+2025-12-26 07:57:40,372 - INFO - 
+Loading data files...
+2025-12-26 07:57:40,372 - INFO - Successfully read /Users/jauneetsingh/task-1/products.csv with encoding: utf-8
+2025-12-26 07:57:40,373 - INFO - Loaded 9 valid rows from products.csv (Total: 9, Valid: 9, Duplicates removed: 0)
+2025-12-26 07:57:40,373 - INFO - Successfully read /Users/jauneetsingh/task-1/websites.csv with encoding: utf-8
+2025-12-26 07:57:40,373 - INFO - Loaded 12 valid rows from websites.csv (Total: 12, Valid: 12, Duplicates removed: 0)
+2025-12-26 07:57:40,373 - INFO - Successfully read /Users/jauneetsingh/task-1/stores.csv with encoding: utf-8
+2025-12-26 07:57:40,373 - INFO - Loaded 14 valid rows from stores.csv (Total: 14, Valid: 14, Duplicates removed: 0)
+2025-12-26 07:57:40,373 - INFO - 
+Searching for product with barcode: 4005808210446
+2025-12-26 07:57:40,373 - INFO - Product found (exact match): Nivea Soft Moisturizing Cream by Nivea
+2025-12-26 07:57:40,373 - INFO - 
+Searching for websites...
+2025-12-26 07:57:40,373 - INFO - Found 4 websites
+2025-12-26 07:57:40,373 - INFO - 
+Searching for nearby stores...
+2025-12-26 07:57:40,374 - INFO - Found 6 nearby stores
+2025-12-26 07:57:40,374 - INFO - 
+Confidence level: High
+2025-12-26 07:57:40,647 - INFO - NumExpr defaulting to 10 threads.
+2025-12-26 07:57:40,829 - INFO - 
+Processing complete!
+2025-12-26 07:58:08,619 - INFO - ============================================================
+2025-12-26 07:58:08,619 - INFO - BARCODE RESOLUTION - APPROACH 1 (ENHANCED)
+2025-12-26 07:58:08,619 - INFO - ============================================================
+2025-12-26 07:58:08,619 - INFO - Barcode:  4005808210446 
+2025-12-26 07:58:08,619 - INFO - Country: united kingdom
+2025-12-26 07:58:08,619 - INFO - City:   london  
+2025-12-26 07:58:08,619 - INFO - 
+Loading data files...
+2025-12-26 07:58:08,619 - INFO - Successfully read /Users/jauneetsingh/task-1/products.csv with encoding: utf-8
+2025-12-26 07:58:08,619 - DEBUG - Row 11: Missing value for 'barcode'
+2025-12-26 07:58:08,619 - DEBUG - Row 12: Duplicate product barcode '4005808210446' removed
+2025-12-26 07:58:08,619 - INFO - Loaded 9 valid rows from products.csv (Total: 11, Valid: 9, Duplicates removed: 1)
+2025-12-26 07:58:08,619 - INFO - Successfully read /Users/jauneetsingh/task-1/websites.csv with encoding: utf-8
+2025-12-26 07:58:08,620 - WARNING - Row 7: Invalid URL format: invalid-url
+2025-12-26 07:58:08,620 - INFO - Loaded 12 valid rows from websites.csv (Total: 12, Valid: 12, Duplicates removed: 0)
+2025-12-26 07:58:08,620 - INFO - Successfully read /Users/jauneetsingh/task-1/stores.csv with encoding: utf-8
+2025-12-26 07:58:08,620 - DEBUG - Row 12: Missing value for 'store_name'
+2025-12-26 07:58:08,620 - INFO - Loaded 12 valid rows from stores.csv (Total: 13, Valid: 12, Duplicates removed: 0)
+2025-12-26 07:58:08,620 - INFO - 
+Searching for product with barcode:  4005808210446 
+2025-12-26 07:58:08,620 - INFO - Product found (exact match): Nivea Soft Moisturizing Cream by Nivea
+2025-12-26 07:58:08,620 - INFO - 
+Searching for websites...
+2025-12-26 07:58:08,620 - INFO - Found 4 websites
+2025-12-26 07:58:08,620 - INFO - 
+Searching for nearby stores...
+2025-12-26 07:58:08,620 - INFO - Found 6 nearby stores
+2025-12-26 07:58:08,620 - INFO - 
+Confidence level: High
+2025-12-26 07:58:08,923 - INFO - NumExpr defaulting to 10 threads.
+2025-12-26 07:58:09,154 - INFO - 
+Processing complete!
+2025-12-26 08:00:37,394 - INFO - ============================================================
+2025-12-26 08:00:37,394 - INFO - BARCODE RESOLUTION - APPROACH 1 (ENHANCED)
+2025-12-26 08:00:37,394 - INFO - ============================================================
+2025-12-26 08:00:37,394 - INFO - Barcode: 4005808210446
+2025-12-26 08:00:37,394 - INFO - Country: UK
+2025-12-26 08:00:37,394 - INFO - City: London
+2025-12-26 08:00:37,394 - INFO - 
+Loading data files...
+2025-12-26 08:00:37,395 - INFO - Successfully read /Users/jauneetsingh/task-1/products.csv with encoding: utf-8
+2025-12-26 08:00:37,395 - INFO - Loaded 9 valid rows from products.csv (Total: 9, Valid: 9, Duplicates removed: 0)
+2025-12-26 08:00:37,395 - INFO - Successfully read /Users/jauneetsingh/task-1/websites.csv with encoding: utf-8
+2025-12-26 08:00:37,395 - INFO - Loaded 12 valid rows from websites.csv (Total: 12, Valid: 12, Duplicates removed: 0)
+2025-12-26 08:00:37,395 - INFO - Successfully read /Users/jauneetsingh/task-1/stores.csv with encoding: utf-8
+2025-12-26 08:00:37,396 - INFO - Loaded 14 valid rows from stores.csv (Total: 14, Valid: 14, Duplicates removed: 0)
+2025-12-26 08:00:37,396 - INFO - 
+Searching for product with barcode: 4005808210446
+2025-12-26 08:00:37,396 - INFO - Product found (exact match): Nivea Soft Moisturizing Cream by Nivea
+2025-12-26 08:00:37,396 - INFO - 
+Searching for websites...
+2025-12-26 08:00:37,396 - INFO - Found 4 websites
+2025-12-26 08:00:37,396 - INFO - 
+Searching for nearby stores...
+2025-12-26 08:00:37,396 - INFO - Found 6 nearby stores
+2025-12-26 08:00:37,396 - INFO - 
+Confidence level: High
+2025-12-26 08:00:37,655 - INFO - NumExpr defaulting to 10 threads.
+2025-12-26 08:00:37,843 - INFO - 
+Processing complete!
